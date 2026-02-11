@@ -1,0 +1,5 @@
+Nome|Idade|EstadoCivil|Profissao|Telefone|Email
+Tony|26|Casado|Desenvolvedor|016996267868|tonycavalcante@gmail.com
+Joao|15|Solteiro|Estudante|011999999999|joao@gmail.com
+Maria|30|Namorando|Analista|11999999999|maria.sem.arroba.com
+Carlos|105|Viuvo|Engenheiro123|021999999999|carlos@uol.com.br
